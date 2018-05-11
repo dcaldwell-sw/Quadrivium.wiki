@@ -1,8 +1,8 @@
 Welcome to the Quadrivium wiki!
 
-Where you are your own Bank!  Everyone gets the same earnings by balance over time.  PoB, Proof of Balance system.  One of the biggest thefts every pulled off on the American public has been the complete removal of the earning of interest on your deposits.  Today, you store your money at a bank, they use that money, leveraged tenfold, to make money. In return, you get basically nothing, except fees and the opportunity to go into debt, instead of just protecting your money.  We used to get value on our deposits in a 7% compounded return.  Then over 20 years you earned money on your money.
+Where you are your own Bank!  Everyone gets the same earnings by balance over time.  PoB, Proof of Balance system.  One of the biggest thefts every pulled off on the American public has been the complete removal of the earning of interest on your deposits.  Today, you store your money at a bank, they use that money, leveraged tenfold, to make money. In return, you get basically nothing, except fees and the opportunity to go into debt, instead of just protecting your money.  
 
-That's gone today, and our financial organizations are now addicted to it, we're never going to see it again.
+We used to get value on our deposits in a 7% compounded return.  Then over 20 years you earned money on your money.  That's gone today, and our financial organizations are now addicted to it, we're never going to see it again.
 
 This currency will attempt to replace that income source that has basically been stolen from the general public.  
 
